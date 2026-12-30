@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+    --color-vurp:#8b46ab;
+    --color-vurp-hover: #763c91;
+    --color-cards: #2e2938;
+    --color-page: #121016;
+}
